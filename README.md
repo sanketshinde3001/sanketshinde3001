@@ -59,12 +59,20 @@ Local image generation and editing with Qwen-Image 2.1 on a 16 GB Apple Silicon 
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhits.sh%2Fapi%2Furns%2Fgithub.com%2Fsanketshinde3001%2Fqwen-image-studio&amp;query=%24.total&amp;label=Views&amp;style=flat-square&amp;labelColor=30363d&amp;color=2563eb" alt="Qwen-Image Studio: views">
 </p>
 
+**[MOSS Image Studio](https://github.com/sanketshinde3001/moss-image-studio)**  
+Local text-to-image generation on Windows with NVIDIA RTX GPUs, including support for 4 GB VRAM through model streaming.
+
+<p>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhits.sh%2Fapi%2Furns%2Fgithub.com%2Fsanketshinde3001%2Fmoss-image-studio&amp;query=%24.total&amp;label=Views&amp;style=flat-square&amp;labelColor=30363d&amp;color=2563eb" alt="MOSS Image Studio: repository views">
+  <a href="https://github.com/sanketshinde3001/moss-image-studio/stargazers"><img src="https://img.shields.io/github/stars/sanketshinde3001/moss-image-studio?style=flat-square&amp;label=Stars&amp;labelColor=30363d&amp;color=a16207" alt="MOSS Image Studio: GitHub stars"></a>
+</p>
+
 <!-- Add future Local LLM projects here. -->
 
 ### Products under development
 
-**Dm2cart**  
-In development.
+**[Meethelper](https://sanketshinde3001.github.io/meethelper-site/)**  
+A local-first meeting notes app for Windows. In private alpha; website available now.
 
 ### What I work with
 
